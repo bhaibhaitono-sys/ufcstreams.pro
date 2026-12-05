@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watch Live UFC Streams - UFC Streams | ufcstreams.cc</title>
+    <meta name="description" content="Watch live UFC, MMA, and Boxing streams in HD on UFC Streams (ufcstreams.cc). Free MMA Streams, MMABite alternative with MamaHD quality.">
+    <meta name="keywords" content="UFC Streams, MMA Streams, MMABite, MamaHD, ufcstreams.cc, live UFC, free UFC streams, watch UFC online">
+    <meta name="author" content="UFC Streams">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://ufcstreams.cc/watch.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="UFC Streams">
+    <meta property="og:title" content="Watch Live UFC Streams - ufcstreams.cc">
+    <meta property="og:description" content="Watch live UFC, MMA, and Boxing streams in HD for free on UFC Streams.">
+    <meta property="og:url" content="https://ufcstreams.cc/watch.html">
+    <meta property="og:image" content="https://ufcstreams.cc/og-image.jpg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Watch Live UFC Streams - ufcstreams.cc">
+    <meta name="twitter:description" content="Watch live UFC, MMA, and Boxing streams in HD for free.">
+    <meta name="twitter:image" content="https://ufcstreams.cc/og-image.jpg">
+
+    <!-- Histats Analytics -->
+    <script type="text/javascript">var _Hasync= _Hasync|| [];
+    _Hasync.push(['Histats.start', '1,5067629,4,4,130,70,00010000']);
+    _Hasync.push(['Histats.fasi', '1']);
+    _Hasync.push(['Histats.track_hits', '']);
+    (function() {
+    var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+    hs.src = ('//s10.histats.com/js15_as.js');
+    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+    })();</script>
+    <noscript><a href="/" target="_blank"><img  src="//sstatic1.histats.com/0.gif?5067629&101" alt="web log free" border="0"></a></noscript>
+
+    <style>
+        :root {
+            --bg-dark: #0a0a0a;
+            --bg-card: #1a1a1a;
+            --bg-card-hover: #252525;
+            --accent-primary: #d90429;
+            --accent-secondary: #ffb703;
+            --text-primary: #f0f0f0;
+            --text-secondary: #a0a0a0;
+            --border-color: #333;
+            --glow: 0 0 10px rgba(217, 4, 41, 0.5);
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-primary);
+            line-height: 1.6;
+            padding-top: 70px;
+            padding-bottom: 100px;
+        }
+
+        .site-header {
+            position: fixed;
+            top: 0; left: 0; width: 100%;
+            background-color: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(5px);
+            border-bottom: 2px solid var(--accent-primary);
+            z-index: 1000;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+        .logo a {
+            font-size: 1.8rem; font-weight: 800;
+            color: var(--text-primary);
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-shadow: var(--glow);
+        }
+        .logo span { color: var(--accent-primary); }
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+        .nav-links a:hover { color: var(--accent-primary); }
+
+        .ad-banner-top {
+            display: flex;
+            justify-content: center;
+            padding: 15px 0;
+            background-color: #111;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .watch-wrapper {
+            max-width: 1600px;
+            margin: 0 auto;
+            padding: 0 15px;
+            display: grid;
+            grid-template-columns: 160px 1fr 160px;
+            gap: 20px;
+        }
+
+        .sidebar-ad-left,
+        .sidebar-ad-right {
+            position: sticky;
+            top: 90px;
+            height: fit-content;
+            display: flex;
+            justify-content: center;
+        }
+
+        .watch-main { min-width: 0; }
+
+        .back-btn {
+            display: inline-block;
+            margin-bottom: 15px;
+            color: var(--accent-secondary);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: color 0.2s;
+        }
+        .back-btn:hover { color: var(--accent-primary); }
+
+        .watch-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: var(--text-primary);
+        }
+        .watch-title span { color: var(--accent-primary); }
+
+        .watch-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            margin-bottom: 18px;
+            background: var(--bg-card);
+            padding: 12px 16px;
+            border-radius: 8px;
+            border-left: 3px solid var(--accent-secondary);
+        }
+
+        .player-container {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            background-color: #000;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 2px solid var(--accent-primary);
+            box-shadow: 0 0 25px rgba(217, 4, 41, 0.3);
+            margin-bottom: 20px;
+        }
+        .player-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .player-loading {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: var(--text-secondary);
+            font-size: 1rem;
+            background: #000;
+            z-index: 1;
+        }
+        .player-loading::after {
+            content: "";
+            width: 30px; height: 30px;
+            border: 4px solid var(--border-color);
+            border-top: 4px solid var(--accent-primary);
+            border-radius: 50%;
+            margin-left: 15px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+
+        .stream-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+        .stream-btn {
+            background-color: var(--bg-card);
+            color: var(--text-primary);
+            border: 1px solid var(--border-color);
+            padding: 10px 18px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-decoration: none;
+            transition: all 0.25s ease;
+            cursor: pointer;
+        }
+        .stream-btn:hover {
+            background-color: var(--accent-primary);
+            border-color: var(--accent-primary);
+            color: #fff;
+            transform: translateY(-2px);
+        }
+
+        .watch-info {
+            background: var(--bg-card);
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid var(--accent-primary);
+            margin-bottom: 20px;
+        }
+        .watch-info h2 {
+            color: var(--accent-secondary);
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+        .watch-info p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            line-height: 1.7;
+        }
+
+        .sticky-bottom-ad {
+            position: fixed;
+            bottom: 0; left: 0; width: 100%;
+            background-color: #111;
+            border-top: 2px solid var(--accent-primary);
+            z-index: 999;
+            display: flex;
+            justify-content: center;
+            padding: 5px 0;
+            box-shadow: 0 -2px 10px rgba(0,0,0,0.5);
+        }
+
+        .popup-ad-container {
+            position: fixed;
+            top: 50%; left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 2000;
+            background-color: var(--bg-card);
+            border: 2px solid var(--accent-primary);
+            border-radius: 10px;
+            box-shadow: 0 0 30px rgba(0,0,0,0.8);
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            padding: 10px;
+        }
+        .popup-ad-close {
+            position: absolute;
+            top: -15px; right: -15px;
+            background-color: var(--accent-primary);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 30px; height: 30px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+        }
+        .popup-ad-close:hover { background-color: #b0021f; }
+
+        @media (max-width: 1400px) {
+            .watch-wrapper { grid-template-columns: 1fr; }
+            .sidebar-ad-left,
+            .sidebar-ad-right { display: none; }
+        }
+
+        @media (max-width: 768px) {
+            .site-header { flex-direction: column; padding: 8px 12px; }
+            .logo a { font-size: 1.3rem; }
+            .nav-links a { margin: 0 6px; font-size: 0.8rem; }
+            body { padding-top: 92px; padding-bottom: 90px; }
+            .ad-banner-top { display: none; }
+            .sticky-bottom-ad { display: none; }
+            .watch-title { font-size: 1.05rem; }
+            .watch-meta { font-size: 0.78rem; padding: 10px 12px; gap: 10px; }
+            .watch-info { padding: 15px; }
+            .watch-info h2 { font-size: 1rem; }
+            .watch-info p { font-size: 0.8rem; }
+            .stream-btn { padding: 8px 14px; font-size: 0.78rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="logo"><a href="index.html">UFC <span>Streams</span></a></div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#">UFC</a>
+            <a href="#">Boxing</a>
+            <a href="#">Football</a>
+        </nav>
+    </header>
+
+    <!-- Top Ad 728x90 -->
+    <div class="ad-banner-top">
+        <script>
+          atOptions = {
+            'key' : 'e4fc907c51b7b7ddc6be39a123cd6cdd',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+          };
+        </script>
+        <script data-cfasync="false" src="https://czernik.org/22/e4fc907c51b7b7ddc6be39a123cd6cdd"></script>
+    </div>
+
+    <div class="watch-wrapper">
+        <!-- Left Ad 160x600 -->
+        <aside class="sidebar-ad-left">
+            <script>
+              atOptions = {
+                'key' : '30939a2f4883be5558ed77cac2d35efb',
+                'format' : 'iframe',
+                'height' : 600,
+                'width' : 160,
+                'params' : {}
+              };
+            </script>
+            <script data-cfasync="false" src="https://czernik.org/22/30939a2f4883be5558ed77cac2d35efb"></script>
+        </aside>
+
+        <main class="watch-main">
+            <a href="index.html" class="back-btn">← Back to All Fights</a>
+
+            <h1 class="watch-title" id="watch-title">Loading match...</h1>
+
+            <div class="watch-meta">
+                <span id="watch-league">🏆 League</span>
+                <span id="watch-date">📅 Date</span>
+                <span id="watch-time">⏰ Time</span>
+            </div>
+
+            <div class="player-container" id="player-container">
+                <div class="player-loading" id="player-loading">Loading stream...</div>
+            </div>
+
+            <div class="stream-actions">
+                <a class="stream-btn" id="open-stream" href="#" target="_blank" rel="noopener">▶ Open Stream in New Tab</a>
+                <a class="stream-btn" href="index.html">← All Matches</a>
+                <button class="stream-btn" onclick="location.reload()">🔄 Refresh Player</button>
+            </div>
+
+            <div class="watch-info">
+                <h2>About This Live Stream</h2>
+                <p>You are watching a live <strong>UFC Streams</strong> event in HD on <strong>ufcstreams.cc</strong>. If the stream buffers, refresh the player or try the "Open Stream in New Tab" option. Our <strong>MMA Streams</strong> and <strong>MMABite</strong>-style links are updated daily to give you <strong>MamaHD</strong>-quality reliability for every fight night.</p>
+            </div>
+        </main>
+
+        <!-- Right Ad 160x600 -->
+        <aside class="sidebar-ad-right">
+            <script>
+              atOptions = {
+                'key' : '30939a2f4883be5558ed77cac2d35efb',
+                'format' : 'iframe',
+                'height' : 600,
+                'width' : 160,
+                'params' : {}
+              };
+            </script>
+            <script data-cfasync="false" src="https://czernik.org/22/30939a2f4883be5558ed77cac2d35efb"></script>
+        </aside>
+    </div>
+
+    <!-- Sticky Bottom Ad 728x90 -->
+    <div class="sticky-bottom-ad">
+        <script>
+          atOptions = {
+            'key' : 'e4fc907c51b7b7ddc6be39a123cd6cdd',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+          };
+        </script>
+        <script data-cfasync="false" src="https://czernik.org/22/e4fc907c51b7b7ddc6be39a123cd6cdd"></script>
+    </div>
+
+    <!-- Popup 300x250 (hidden by default, shown via CSS class) -->
+    <div id="popup-ad-modal" class="popup-ad-container">
+        <button id="close-popup-ad" class="popup-ad-close">&times;</button>
+        <div id="popup-ad-content">
+            <script>
+              atOptions = {
+                'key' : 'e1f944eced999ec3abe4e7d5a9833ba8',
+                'format' : 'iframe',
+                'height' : 250,
+                'width' : 300,
+                'params' : {}
+              };
+            </script>
+            <script data-cfasync="false" src="https://czernik.org/22/e1f944eced999ec3abe4e7d5a9833ba8"></script>
+        </div>
+    </div>
+
+    <!-- Popunder -->
+    <script data-cfasync="false" src="https://capitalhospitals.org/1/d3ce03726cb94678b4d08c91a2d46d6c"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const params = new URLSearchParams(window.location.search);
+            const matchId = params.get('id');
+
+            const titleEl = document.getElementById('watch-title');
+            const leagueEl = document.getElementById('watch-league');
+            const dateEl = document.getElementById('watch-date');
+            const timeEl = document.getElementById('watch-time');
+            const playerContainer = document.getElementById('player-container');
+            const playerLoading = document.getElementById('player-loading');
+            const openStreamBtn = document.getElementById('open-stream');
+
+            async function loadMatch() {
+                if (!matchId) {
+                    titleEl.textContent = 'No match selected';
+                    if (playerLoading) playerLoading.textContent = 'Go back to the homepage and pick a fight.';
+                    return;
+                }
+                try {
+                    const res = await fetch('https://flyembed-panel.pages.dev/flyembed/matches');
+                    const data = await res.json();
+                    const match = data.matches.find(m => String(m.id) === String(matchId));
+                    if (!match) {
+                        titleEl.textContent = 'Match not found';
+                        if (playerLoading) playerLoading.textContent = 'This match is no longer available. Check the homepage.';
+                        return;
+                    }
+                    renderMatch(match);
+                } catch (err) {
+                    console.error(err);
+                    titleEl.textContent = 'Stream unavailable';
+                    if (playerLoading) playerLoading.textContent = 'Failed to load match. Refresh the page.';
+                }
+            }
+
+            function renderMatch(match) {
+                document.title = `${match.teamOne} vs ${match.teamTwo} - UFC Streams | ufcstreams.cc`;
+                titleEl.innerHTML = `${match.teamOne || 'TBD'} <span>vs</span> ${match.teamTwo || 'TBD'}`;
+                leagueEl.textContent = '🏆 ' + (match.league || 'Sports');
+                const dateStr = match.date ? new Date(match.date + 'T00:00:00').toLocaleDateString('en-US', { weekday:'short', month:'short', day:'numeric' }) : 'TBD';
+                dateEl.textContent = '📅 ' + dateStr;
+                timeEl.textContent = '⏰ ' + (match.time || 'TBD');
+
+                if (match.iframeUrl) {
+                    const iframe = document.createElement('iframe');
+                    iframe.src = match.iframeUrl;
+                    iframe.allowFullscreen = true;
+                    iframe.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+                    iframe.setAttribute('referrerpolicy', 'no-referrer');
+                    iframe.onload = () => { if (playerLoading) playerLoading.style.display = 'none'; };
+                    playerContainer.appendChild(iframe);
+
+                    openStreamBtn.href = match.iframeUrl;
+                    openStreamBtn.style.display = 'inline-block';
+                } else {
+                    if (playerLoading) playerLoading.textContent = 'No stream link available for this match.';
+                    openStreamBtn.style.display = 'none';
+                }
+            }
+
+            // Popup Ad - just show/hide the pre-rendered modal
+            const popupModal = document.getElementById('popup-ad-modal');
+            function showPopupAd() {
+                popupModal.style.display = 'flex';
+            }
+            document.getElementById('close-popup-ad').addEventListener('click', () => popupModal.style.display = 'none');
+            setTimeout(showPopupAd, Math.floor(Math.random() * 10000) + 5000);
+
+            loadMatch();
+        });
+    </script>
+
+    <!-- 468x60 Footer Ad -->
+    <div style="display:flex;justify-content:center;padding:30px 0;margin-top:20px;background:#111;">
+        <script>
+          atOptions = {
+            'key' : '387f64497d1441a2cde2ed55c10387cf',
+            'format' : 'iframe',
+            'height' : 60,
+            'width' : 468,
+            'params' : {}
+          };
+        </script>
+        <script data-cfasync="false" src="https://czernik.org/22/387f64497d1441a2cde2ed55c10387cf"></script>
+    </div>
+</body>
+</html>
